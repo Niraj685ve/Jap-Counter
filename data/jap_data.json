@@ -1,7 +1,7 @@
 {
   "perm": 160421,
-  "trip": 1500,
-  "version": 154179,
+  "trip": 0,
+  "version": 154180,
   "milestoneDates": {
     "1000": "2026-09-01T06:05:44.058Z",
     "5000": "2026-09-03T16:17:08.848Z",
@@ -123,6 +123,6 @@
     "vibrationMs": 0
   },
   "deviceId": "dev_ezh0kxit",
-  "updatedAt": "2026-12-10T04:35:52.524Z",
+  "updatedAt": "2026-12-11T03:42:00.270Z",
   "appVersion": "v20.5"
 }
