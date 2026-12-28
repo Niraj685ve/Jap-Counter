@@ -1,7 +1,7 @@
 {
   "perm": 184717,
-  "trip": 1762,
-  "version": 178493,
+  "trip": 0,
+  "version": 178494,
   "milestoneDates": {
     "1000": "2026-09-01T06:05:44.058Z",
     "5000": "2026-09-03T16:17:08.848Z",
@@ -133,7 +133,7 @@
     "2026-12-27": 1762
   },
   "settings": {
-    "audioDuration": 1.5,
+    "audioDuration": 1.6,
     "japsPerAudio": 1,
     "tapCooldown": 150,
     "backupEvery": 20,
@@ -142,6 +142,6 @@
     "vibrationMs": 0
   },
   "deviceId": "dev_ezh0kxit",
-  "updatedAt": "2026-12-27T03:28:41.328Z",
+  "updatedAt": "2026-12-28T03:56:11.314Z",
   "appVersion": "v20.5"
 }
